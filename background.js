@@ -33,7 +33,7 @@ chrome.action.onClicked.addListener((tab) => {
           justify-content: space-between;
           align-items: center;
 
-          width: 350px;
+          width: 550px;
 
           box-shadow: 0 4px 12px rgba(0,0,0,0.3);
 
@@ -103,7 +103,7 @@ chrome.action.onClicked.addListener((tab) => {
       el.className = 'pop-up';
 
       const textHtml = document.createElement("div");
-      textHtml.textContent = "Text Copied";
+      textHtml.textContent = `${textToCopy} copied`;
       textHtml.className = "popup-text";
 
       const closeButton = document.createElement("button");
